@@ -30,9 +30,15 @@ The application includes a dashboard with productivity statistics, task filterin
 
 ## 2. Application Dashboard
 
-The following screenshot shows the TaskFlow AI dashboard running locally.
+The following screenshots show the TaskFlow AI dashboard and local development environment.
 
-![TaskFlow AI Dashboard](screenshots/taskflow-dashboard.webp)
+### TaskFlow AI Dashboard
+
+![TaskFlow AI Dashboard](screenshots/taskflow-dashboard.png)
+
+### Development Environment
+
+![TaskFlow AI Development Environment](screenshots/taskflow-development.png)
 
 *Dashboard demonstration: task overview, productivity statistics, completion progress, task search, filters, priority labels and AI-generated action steps.*
 
