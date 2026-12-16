@@ -1,0 +1,12 @@
+import { Router } from "express";
+import { body } from "express-validator";
+import { protect } from "../middleware/auth.middleware.js";
+import { listTasks, createTask, updateTask, deleteTask, taskStats } from "../controllers/task.controller.js";
+const router = Router();
+router.use(protect);
+router.get("/", listTasks);
+router.get("/stats", taskStats);
+router.post("/", [body("title").trim().notEmpty().withMessage("Task title is required"), body("priority").optional().isIn(["Low", "Medium", "High"]), body("status").optional().isIn(["Todo", "In Progress", "Completed"])], createTask);
+router.patch("/:id", updateTask);
+router.delete("/:id", deleteTask);
+export default router;
